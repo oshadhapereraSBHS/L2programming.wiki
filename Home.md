@@ -1,8 +1,8 @@
 Game overview
-- flappy bird style game with player having to avoid walls.
+- flappy bird style game but the player will have to dodge enemies and collect hearts.
 
 Winning and losing
-- loses when wall is touched. can replay to improve score.
+- loses when enemy is touched. can replay to improve score.
 
 User control
 - directional keys to move player
